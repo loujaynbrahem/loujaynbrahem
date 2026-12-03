@@ -8,8 +8,6 @@
 -  **Cloud & DevOps:** containers, CI/CD, infrastructure
 -  **Cybersecurity:** learning how systems break so I can build them better
 
-## 🛠️ Stuff I've built
-- **[expense-tracker](https://github.com/loujaynbrahem/expense-tracker):** Flask expense tracker with a DevOps workflow
 
 ## 📫 Reach me
 [LinkedIn](https://www.linkedin.com/in/louja%C3%AFn-brahem-776856300/) · [email](loujainbrahem@gmail.com)
