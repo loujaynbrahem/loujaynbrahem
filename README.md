@@ -6,7 +6,6 @@
 ## 🧩 What I'm into
 -  **AI, ML & Data:** building and understanding models and data pipelines
 -  **Cloud & DevOps:** containers, CI/CD, infrastructure
--  **Cybersecurity:** learning how systems break so I can build them better
 
 
 ## 📫 Reach me
